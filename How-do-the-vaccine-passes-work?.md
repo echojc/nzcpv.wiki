@@ -1,6 +1,6 @@
-With the vaccine passes coming into widespread use soon, it's good to have a general understanding of how they work, and more importantly _why_ we can use and trust them to indicate the vaccination status of an individual.
+With the vaccine passes coming into use soon, it's good to have a general understanding of how they work, and more importantly _why_ we can trust them to indicate a person's vaccination status.
 
-This is especially important for business owners, event organisers, and so on, who need to scan and validate passes in order to meet the requirements for operating under the traffic light system.
+This is especially important for business owners, gathering organisers, and so on, who need to validate passes in order to meet the requirements for operating under the traffic light system.
 
 ### Other resources
 * [General information about the passes](https://covid19.govt.nz/covid-19-vaccines/covid-19-vaccination-certificates/my-vaccine-pass/) (covid19.govt.nz)
@@ -9,15 +9,9 @@ This is especially important for business owners, event organisers, and so on, w
 * [My implementation written in Go](https://github.com/echojc/nzcpv) (github.com/echojc)
 * [Javascript implementation by the team from vaxx.nz](https://github.com/vaxxnz/nzcp-js) (github.com/vaxxnz)
 
-# What's a QR code?
+# What's on the vaccine pass?
 
-Think of a QR code as a 2D barcode. A typical product barcode is one-dimensional and probably encodes some kind of identification number. On the other hand, a QR code typically contains arbitrary data encoded into a two-dimensional grid. Because of this, QR codes can generally contain more information than a barcode and this means they are a convenient way to pass data between devices - for example, a website link or contact information.
-
-Physically, it works the same way as a barcode: the light and dark parts of the code form a particular pattern that a scanning device can convert into meaningful data - and this is how data from your pass gets communicated to the verifier app.
-
-# What data does the vaccine pass contain?
-
-In short, each pass contains the information printed on the pass, plus several more pieces of unprinted data:<sup>1</sup>
+In short, the QR code on each pass contains the information printed on the pass, plus a few more pieces of unprinted data:<sup>1</sup>
 
 | Data           | Example                                         | Printed? |
 | -------------- | ----------------------------------------------- | :------: |
@@ -30,7 +24,7 @@ In short, each pass contains the information printed on the pass, plus several m
 | Unique pass ID | `urn:uuid:60a4f54d-4e30-4332-be33-ad78b1eafa4b` | no       |
 | Signature      | arbitrary data                                  | no       |
 
-When your code is scanned, the scanning device parses all this data out of the QR code so that it can display it to the user. Note that although the expiry date is printed on the pass, the [official app](https://www.health.govt.nz/node/15219) chooses not to display it on the device's screen.
+When a pass is scanned, the device reads all this data out of the QR code and displays certain portions of it to the user. For example, although the expiry date is printed on every physical pass, the [official app](https://www.health.govt.nz/node/15219) chooses not to display it on the device's screen.
 
 # How does verification work?
 
@@ -42,7 +36,7 @@ Verifying a pass is the most important feature of the system. Since the data on 
 
 The system wouldn't work if any of these things could be done. To prevent these things from happening, the data in the pass is _signed_.
 
-Signing is a practice using cryptography to mathematically prove that certain pieces of data have not be tampered with. This is why each pass contains a _signature_: a pair of ~80-digit numbers<sup>2</sup> that can be used to mathematically determine whether the data in the pass has been changed.
+Signing is the practice of using cryptographic principles to mathematically prove that data has not be tampered with. This is why each pass contains a _signature_: in the case of these vaccine passes, this is a pair of ~80-digit numbers<sup>2</sup> that can be used to mathematically determine whether the data in the pass has been changed.
 
 Moreover, the maths ensures that only someone in possession of what is called the _private key_ is able to generate these signatures for a pass. From a practicality standpoint, it is impossible for anyone without this key to calculate a valid signature. The private key for the vaccine passes is (presumably) kept under lock-and-key at the Ministry of Health.
 
