@@ -54,7 +54,7 @@ Practically, the only way to ensure that the person presenting a pass is the sam
 
 * **Bring photo ID.** Since the only identification information on a pass is your name and date of birth, a driver's license or similar is needed to properly establish that a pass actually belongs to you.
 * **Passes are secure.** Any pass that validates is guaranteed to be a genuine pass issued by the Ministry of Health. It is impossible from a practicality standpoint to create a fake pass.
-  * Following from this, there is no black market for passes since they can't be faked or given to someone else (provided photo ID is used).
+  * Following from this, there is no black market for passes since they can't be faked or given to someone else (provided business owners and gathering organisers are vigilant with photo ID).
 * **Personally identifiable information is unencrypted.** This makes sense from a technical perspective, but if you are concerned about privacy, make sure you either trust the person doing the scanning, or make sure they are using the official app which doesn't keep any records. Legislation is being drafted to limit what data may or may not be retained.<sup>3</sup>
 
 ***
