@@ -38,7 +38,7 @@ The system wouldn't work if any of these things could be done. To prevent these 
 
 Signing is the practice of using cryptographic principles to mathematically prove that data has not be tampered with. This is why each pass contains a _signature_: in the case of these vaccine passes, this is a pair of ~80-digit numbers<sup>2</sup> that can be used to mathematically determine whether the data in the pass has been changed.
 
-Moreover, the maths ensures that only someone in possession of what is called the _private key_ is able to generate these signatures for a pass. This private key is kept under lock-and-key by the Ministry of Health.<sup>3</sup> From a practical standpoint, without this private key, it is impossible to compute a valid signature.
+Moreover, the maths ensures that only someone in possession of what's called the _private key_ is able to generate these signatures for a pass. This private key is kept under lock-and-key by the Ministry of Health.<sup>3</sup> From a practical standpoint, without this private key, it is impossible to compute a valid signature.
 
 In practice, this means that **any vaccine pass that passes verification is guaranteed to be genuine**. Any attempt to change even one bit of information in a pass will mean that the pass will no longer validate.
 
@@ -52,7 +52,7 @@ Practically, the only way to ensure that the person presenting a pass is the sam
 
 # So what does this mean for me?
 
-* **Bring photo ID.** Since the only identification information on a pass is your name and date of birth, a driver's license or similar is needed to properly establish that a pass actually belongs to you.
+* **Bring photo ID.** Since the only identification information on a pass is your name and date of birth, a driver's licence or similar is needed to properly establish that a pass actually belongs to you.
 * **Passes are secure.** Any pass that validates is guaranteed to be a genuine pass issued by the Ministry of Health. It is impossible from a practical standpoint to create a fake pass.
   * Following from this, there is no black market for passes since they can't be faked or given to someone else (provided business owners and gathering organisers are vigilant with photo ID).
 * **Personally identifiable information is unencrypted.** This makes sense from a technical perspective, but if you are concerned about privacy, make sure you either trust the person doing the scanning, or make sure they are using the official app which doesn't keep any records.
