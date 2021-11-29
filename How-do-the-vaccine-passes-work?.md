@@ -67,7 +67,7 @@ _I would like to thank [36wish](https://github.com/36wish) for helping me proofr
 
 <sup>1</sup> Passes also contain extra data to conform to certain standards. Under the hood, the pass is a [verifiable credential](https://www.w3.org/TR/vc-data-model/), formatted as a [COSE structure](https://datatracker.ietf.org/doc/html/rfc8152), which is then [base32 encoded](https://datatracker.ietf.org/doc/html/rfc4648#section-6).
 
-<sup>2</sup> Passes are signed with ECDSA using P-256 and SHA-256; 256 bits approximates to roughly 80 digits in decimal. Public keys are distributed via HTTPS on the path `/.well-known/did.json`.
+<sup>2</sup> Passes are signed with ECDSA using P-256 and SHA-256; 256 bits approximates to roughly 80 digits in decimal. Public keys are distributed via HTTPS on the path `/.well-known/did.json` on the domain of the issuer.
 
 <sup>3</sup> Technically speaking, this responsibility has been contracted out to the tech company providing the underlying services. See [this media release](https://www.health.govt.nz/node/15082).
 
