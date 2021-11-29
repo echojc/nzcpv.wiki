@@ -57,7 +57,7 @@ Practically, the only way to ensure that the person presenting a pass is the sam
   * Following from this, there is no black market for passes since they can't be faked or given to someone else (provided business owners and gathering organisers are vigilant with photo ID).
 * **Personally identifiable information is unencrypted.** This makes sense from a technical perspective, but if you are concerned about privacy, make sure you either trust the person doing the scanning, or make sure they are using the official app which doesn't keep any records.
   * If you have passwords based on your birthday, now might be a good time to change them, since anyone who scans your pass can see your date of birth!
-  * Legislation is being drafted to limit what data may or may not be retained.<sup>3</sup>
+  * There is legislation that limits what data may be retained.<sup>3</sup>
 
 ***
 
@@ -67,4 +67,4 @@ Practically, the only way to ensure that the person presenting a pass is the sam
 
 <sup>2</sup> Passes are signed with ECDSA using P-256 and SHA-256; 256 bits approximates to roughly 80 digits in decimal. Public keys are distributed via HTTPS on the path `/.well-known/did.json`.
 
-<sup>3</sup> See [https://github.com/minhealthnz/nzcovidpass-spec#third-party-verifier-apps](https://github.com/minhealthnz/nzcovidpass-spec#third-party-verifier-apps).
+<sup>3</sup> See [COVID-19 Response (Vaccinations) Legislation Act 2021 Section 15](https://www.legislation.govt.nz/act/public/2021/0051/latest/LMS603435.html).
