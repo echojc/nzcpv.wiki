@@ -61,7 +61,7 @@ Practically, the only way to ensure that the person presenting a pass is the sam
 
 ***
 
-_I would like to thank [36wish](https://github.com/36wish) for helping me proofread this._
+_I would like to thank [36wish](https://github.com/36wish) for helping me proofread this article._
 
 ###### Notes
 
