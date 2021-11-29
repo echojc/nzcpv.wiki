@@ -48,7 +48,7 @@ Good question! [All this theoretical security means nothing](https://xkcd.com/53
 
 Practically, the only way to ensure that the person presenting a pass is the same as the person identified by the pass is through the use of secondary photo ID. Anyone validating passes needs to confirm two things:
 * The pass itself is valid, _and_
-* The bearer of a pass is indeed the person identified by the pass.
+* The bearer of a pass is indeed the person identified by the pass, using photo ID to check the name and date of birth.
 
 # So what does this mean for me?
 
