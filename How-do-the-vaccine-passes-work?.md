@@ -67,6 +67,6 @@ Practically, the only way to ensure that the person presenting a pass is the sam
 
 <sup>2</sup> Passes are signed with ECDSA using P-256 and SHA-256; 256 bits approximates to roughly 80 digits in decimal. Public keys are distributed via HTTPS on the path `/.well-known/did.json`.
 
-<sup>3</sup> Technically speaking, this responsibility has been delegated to the tech company providing the underlying services. See [this media release](https://www.health.govt.nz/node/15082).
+<sup>3</sup> Technically speaking, this responsibility has been contracted out to the tech company providing the underlying services. See [this media release](https://www.health.govt.nz/node/15082).
 
 <sup>4</sup> See [COVID-19 Response (Vaccinations) Legislation Act 2021 Section 15](https://www.legislation.govt.nz/act/public/2021/0051/latest/LMS603435.html).
