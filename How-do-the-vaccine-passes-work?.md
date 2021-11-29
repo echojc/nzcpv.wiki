@@ -63,6 +63,6 @@ Practically, the only way to ensure that the person presenting a pass is the sam
 
 <sup>1</sup> Passes also contain extra data to conform to certain standards. Under the hood, the pass is a [verifiable credential](https://www.w3.org/TR/vc-data-model/), formatted as a [COSE structure](https://datatracker.ietf.org/doc/html/rfc8152), which is then [base32 encoded](https://datatracker.ietf.org/doc/html/rfc4648#section-6).
 
-<sup>2</sup> Passes are signed with ECDSA using P-256 and SHA-256; 256 bits approximates to roughly 80 digits in decimal.
+<sup>2</sup> Passes are signed with ECDSA using P-256 and SHA-256; 256 bits approximates to roughly 80 digits in decimal. Public keys are distributed via HTTPS on the path `/.well-known/did.json`.
 
 <sup>3</sup> See [https://github.com/minhealthnz/nzcovidpass-spec#third-party-verifier-apps](https://github.com/minhealthnz/nzcovidpass-spec#third-party-verifier-apps).
