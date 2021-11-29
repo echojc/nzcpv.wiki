@@ -13,16 +13,16 @@ This is especially important for business owners, gathering organisers, and so o
 
 In short, the QR code on each pass contains all the information physically printed on the pass, plus a few more pieces of data that are only present in the code itself:<sup>1</sup>
 
-| Data           | Example                                         | Printed? |
-| -------------- | ----------------------------------------------- | :------: |
-| Given name     | `Jack`                                          | yes      |
-| Family name    | `Sparrow`                                       | yes      |
-| Date of birth  | `1960-04-16`                                    | yes      |
-| Expiry date    | `2031-11-03`                                    | yes      |
-| Issue date     | `2021-11-03`                                    | no       |
-| Issuer         | `did:web:nzcp.covid19.health.nz`                | no       |
-| Unique pass ID | `urn:uuid:60a4f54d-4e30-4332-be33-ad78b1eafa4b` | no       |
-| Signature      | arbitrary data                                  | no       |
+| Data           | Example                                         | Printed on pass? | Displayed by official app? |
+| -------------- | ----------------------------------------------- | :--------------: | :------------------------: |
+| Given name     | `Jack`                                          | yes              | yes                        |
+| Family name    | `Sparrow`                                       | yes              | yes                        |
+| Date of birth  | `1960-04-16`                                    | yes              | yes                        |
+| Expiry date    | `2031-11-03`                                    | yes              | -                          |
+| Issue date     | `2021-11-03`                                    | -                | -                          |
+| Issuer         | `did:web:nzcp.covid19.health.nz`                | -                | -                          | 
+| Unique pass ID | `urn:uuid:60a4f54d-4e30-4332-be33-ad78b1eafa4b` | -                | -                          |
+| Signature      | arbitrary data                                  | -                | -                          |
 
 When a pass is scanned, the device reads all this data out of the QR code and displays certain portions of it to the user. For example, although the expiry date is printed on every physical pass, the [official app](https://www.health.govt.nz/node/15219) chooses not to display it on the device's screen.
 
