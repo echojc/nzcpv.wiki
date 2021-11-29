@@ -11,7 +11,7 @@ This is especially important for business owners, gathering organisers, and so o
 
 # What's on the vaccine pass?
 
-In short, the QR code on each pass contains the information printed on the pass, plus a few more pieces of unprinted data:<sup>1</sup>
+In short, the QR code on each pass contains all the information physically printed on the pass, plus a few more pieces of data that are only present in the code itself:<sup>1</sup>
 
 | Data           | Example                                         | Printed? |
 | -------------- | ----------------------------------------------- | :------: |
