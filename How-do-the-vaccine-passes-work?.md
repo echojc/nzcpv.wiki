@@ -46,13 +46,13 @@ Signing is a practice using cryptography to mathematically prove that certain pi
 
 Moreover, the maths ensures that only someone in possession of what is called the _private key_ is able to generate these signatures for a pass. From a practicality standpoint, it is impossible for anyone without this key to calculate a valid signature. The private key for the vaccine passes is (presumably) kept under lock-and-key at the Ministry of Health.
 
-In practice, this means that **any vaccine pass that passes verification is guaranteed to be genuine**. Any attempt to change even one bit of information in a pass will mean that the pass can no longer validate.
+In practice, this means that **any vaccine pass that passes verification is guaranteed to be genuine**. Any attempt to change even one bit of information in a pass will mean that the pass will no longer validate.
 
 # But what if I just give my pass to someone else?
 
 Good question! [All this theoretical security means nothing](https://xkcd.com/538/) if there was no way to tie a pass to a person. 
 
-Practically, the only way to ensure that the person presenting a pass is the same as the person identified by the pass is to through the use of a secondary photo ID. Anyone validating these passes needs to confirm two things:
+Practically, the only way to ensure that the person presenting a pass is the same as the person identified by the pass is through the use of secondary photo ID. Anyone validating passes needs to confirm two things:
 * The pass itself is valid, _and_
 * The bearer of a pass is indeed the person identified by the pass.
 
