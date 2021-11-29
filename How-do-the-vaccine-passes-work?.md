@@ -61,6 +61,8 @@ Practically, the only way to ensure that the person presenting a pass is the sam
 
 ***
 
+_I would like to thank [36wish](https://github.com/36wish) for helping me proofread this._
+
 ###### Notes
 
 <sup>1</sup> Passes also contain extra data to conform to certain standards. Under the hood, the pass is a [verifiable credential](https://www.w3.org/TR/vc-data-model/), formatted as a [COSE structure](https://datatracker.ietf.org/doc/html/rfc8152), which is then [base32 encoded](https://datatracker.ietf.org/doc/html/rfc4648#section-6).
